@@ -1,0 +1,304 @@
+{
+  "source": "Result lines shown by the calculator on fpvdrone.racing/tools/thrust-to-weight-calculator for these inputs",
+  "captured": "2026-12-25",
+  "cases": [
+    {
+      "id": "thrust-default",
+      "locale": "en",
+      "input": {
+        "thrustPerMotorG": 1500,
+        "motors": 4,
+        "weightG": 650
+      },
+      "rows": [
+        {
+          "label": "Thrust-to-weight ratio",
+          "value": "9.23 : 1"
+        },
+        {
+          "label": "Fits",
+          "value": "Freestyle"
+        },
+        {
+          "label": "Total max thrust",
+          "value": "6,000 g"
+        },
+        {
+          "label": "Share of max thrust needed to hover",
+          "value": "10.8 %"
+        },
+        {
+          "label": "Weight you can add and stay at 2:1",
+          "value": "2,350 g"
+        },
+        {
+          "label": "Per motor for 2:1 (minimum)",
+          "value": "325 g"
+        },
+        {
+          "label": "Per motor for 3:1 (cinematic)",
+          "value": "488 g"
+        },
+        {
+          "label": "Per motor for 5:1 (freestyle)",
+          "value": "813 g"
+        },
+        {
+          "label": "Per motor for 10:1 (racing)",
+          "value": "1,625 g"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Between 5:1 and 10:1 there is plenty of punch for freestyle tricks and fast recoveries."
+      ]
+    },
+    {
+      "id": "thrust-hex-too-low",
+      "locale": "en",
+      "input": {
+        "thrustPerMotorG": 900,
+        "motors": 6,
+        "weightG": 3200
+      },
+      "rows": [
+        {
+          "label": "Thrust-to-weight ratio",
+          "value": "1.69 : 1"
+        },
+        {
+          "label": "Fits",
+          "value": "Too low to fly well"
+        },
+        {
+          "label": "Total max thrust",
+          "value": "5,400 g"
+        },
+        {
+          "label": "Share of max thrust needed to hover",
+          "value": "59.3 %"
+        },
+        {
+          "label": "Per motor for 2:1 (minimum)",
+          "value": "1,067 g"
+        },
+        {
+          "label": "Per motor for 3:1 (cinematic)",
+          "value": "1,600 g"
+        },
+        {
+          "label": "Per motor for 5:1 (freestyle)",
+          "value": "2,667 g"
+        },
+        {
+          "label": "Per motor for 10:1 (racing)",
+          "value": "5,333 g"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Below 2:1 the craft has little or no power in reserve. It may lift off, but it will struggle to climb, stop a descent or hold position in wind."
+      ]
+    },
+    {
+      "id": "thrust-cinematic",
+      "locale": "en",
+      "input": {
+        "thrustPerMotorG": 600,
+        "motors": 4,
+        "weightG": 700
+      },
+      "rows": [
+        {
+          "label": "Thrust-to-weight ratio",
+          "value": "3.43 : 1"
+        },
+        {
+          "label": "Fits",
+          "value": "Cinematic and cruising"
+        },
+        {
+          "label": "Total max thrust",
+          "value": "2,400 g"
+        },
+        {
+          "label": "Share of max thrust needed to hover",
+          "value": "29.2 %"
+        },
+        {
+          "label": "Weight you can add and stay at 2:1",
+          "value": "500 g"
+        },
+        {
+          "label": "Per motor for 2:1 (minimum)",
+          "value": "350 g"
+        },
+        {
+          "label": "Per motor for 3:1 (cinematic)",
+          "value": "525 g"
+        },
+        {
+          "label": "Per motor for 5:1 (freestyle)",
+          "value": "875 g"
+        },
+        {
+          "label": "Per motor for 10:1 (racing)",
+          "value": "1,750 g"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Between 3:1 and 5:1 there is a comfortable reserve for smooth cinematic flying, cruising and carrying a camera."
+      ]
+    },
+    {
+      "id": "thrust-default",
+      "locale": "ro",
+      "input": {
+        "thrustPerMotorG": 1500,
+        "motors": 4,
+        "weightG": 650
+      },
+      "rows": [
+        {
+          "label": "Raport tracțiune-greutate",
+          "value": "9,23 : 1"
+        },
+        {
+          "label": "Potrivit pentru",
+          "value": "Freestyle"
+        },
+        {
+          "label": "Tracțiune maximă totală",
+          "value": "6.000 g"
+        },
+        {
+          "label": "Parte din tracțiunea maximă necesară la staționare",
+          "value": "10,8 %"
+        },
+        {
+          "label": "Greutate pe care o poți adăuga rămânând la 2:1",
+          "value": "2.350 g"
+        },
+        {
+          "label": "Pe motor pentru 2:1 (minim)",
+          "value": "325 g"
+        },
+        {
+          "label": "Pe motor pentru 3:1 (cinematic)",
+          "value": "488 g"
+        },
+        {
+          "label": "Pe motor pentru 5:1 (freestyle)",
+          "value": "813 g"
+        },
+        {
+          "label": "Pe motor pentru 10:1 (curse)",
+          "value": "1.625 g"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Între 5:1 și 10:1 este destulă forță pentru figuri de freestyle și redresări rapide."
+      ]
+    },
+    {
+      "id": "thrust-hex-too-low",
+      "locale": "ro",
+      "input": {
+        "thrustPerMotorG": 900,
+        "motors": 6,
+        "weightG": 3200
+      },
+      "rows": [
+        {
+          "label": "Raport tracțiune-greutate",
+          "value": "1,69 : 1"
+        },
+        {
+          "label": "Potrivit pentru",
+          "value": "Prea mic pentru un zbor bun"
+        },
+        {
+          "label": "Tracțiune maximă totală",
+          "value": "5.400 g"
+        },
+        {
+          "label": "Parte din tracțiunea maximă necesară la staționare",
+          "value": "59,3 %"
+        },
+        {
+          "label": "Pe motor pentru 2:1 (minim)",
+          "value": "1.067 g"
+        },
+        {
+          "label": "Pe motor pentru 3:1 (cinematic)",
+          "value": "1.600 g"
+        },
+        {
+          "label": "Pe motor pentru 5:1 (freestyle)",
+          "value": "2.667 g"
+        },
+        {
+          "label": "Pe motor pentru 10:1 (curse)",
+          "value": "5.333 g"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Sub 2:1 aparatul are puțină rezervă de putere sau deloc. Poate decola, dar urcă greu, oprește greu o coborâre și se ține greu pe loc în vânt."
+      ]
+    },
+    {
+      "id": "thrust-cinematic",
+      "locale": "ro",
+      "input": {
+        "thrustPerMotorG": 600,
+        "motors": 4,
+        "weightG": 700
+      },
+      "rows": [
+        {
+          "label": "Raport tracțiune-greutate",
+          "value": "3,43 : 1"
+        },
+        {
+          "label": "Potrivit pentru",
+          "value": "Cinematic și croazieră"
+        },
+        {
+          "label": "Tracțiune maximă totală",
+          "value": "2.400 g"
+        },
+        {
+          "label": "Parte din tracțiunea maximă necesară la staționare",
+          "value": "29,2 %"
+        },
+        {
+          "label": "Greutate pe care o poți adăuga rămânând la 2:1",
+          "value": "500 g"
+        },
+        {
+          "label": "Pe motor pentru 2:1 (minim)",
+          "value": "350 g"
+        },
+        {
+          "label": "Pe motor pentru 3:1 (cinematic)",
+          "value": "525 g"
+        },
+        {
+          "label": "Pe motor pentru 5:1 (freestyle)",
+          "value": "875 g"
+        },
+        {
+          "label": "Pe motor pentru 10:1 (curse)",
+          "value": "1.750 g"
+        }
+      ],
+      "message": null,
+      "notes": [
+        "Între 3:1 și 5:1 există o rezervă comodă pentru zbor cinematic lin, croazieră și transportul unei camere."
+      ]
+    }
+  ]
+}

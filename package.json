@@ -1,0 +1,49 @@
+{
+  "name": "thrust-to-weight-calculator",
+  "version": "1.0.0",
+  "description": "Thrust-to-weight ratio calculator for FPV drones and multirotors: ratio, hover thrust share and the flying style it suits. TypeScript, tested, EN + RO.",
+  "type": "module",
+  "license": "MIT",
+  "author": "fpvdrone.racing (https://fpvdrone.racing/)",
+  "homepage": "https://fpvdrone.racing/tools/thrust-to-weight-calculator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fpvdroneracing/thrust-to-weight-calculator.git"
+  },
+  "bugs": "https://github.com/fpvdroneracing/thrust-to-weight-calculator/issues",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "fpv",
+    "drone",
+    "thrust-to-weight",
+    "multirotor",
+    "calculator",
+    "brushless-motor",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3",
+    "vitest": "4.1.9"
+  }
+}
